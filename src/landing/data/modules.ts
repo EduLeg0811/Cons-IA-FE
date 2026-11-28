@@ -268,9 +268,9 @@ export const landingCategories: LandingCategory[] = [
       {
         title: 'Livros em PDF',
         description: 'Acervo de livros em PDF.',
-        icon: Globe,
-        href: 'https://drive.google.com/drive/folders/1Mp6Zfhq-peIYlo9Js0wYRX2DnRjFYyUj?usp=sharing',
-        external: true,
+        icon: BookOpen,
+        href: '#/livros-pdf',
+        external: false,
         moduleKey: 'livros_pdf',
       },
     ],
