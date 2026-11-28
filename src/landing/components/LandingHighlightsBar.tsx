@@ -15,8 +15,8 @@ type HighlightedAppSelection = {
 // e a descrição continuam sendo reutilizados a partir da seção original.
 // ==========================================================================----
 const HIGHLIGHTED_APPS: HighlightedAppSelection[] = [
-  { categoryKey: 'bots', appTitle: 'ConsBOT', appText: 'ChatGPT ● ConsBOT' },
-  { categoryKey: 'apps', appTitle: 'LexiCons', appText: 'Dicionários ● LexiCons' },
+  { categoryKey: 'bots', appTitle: 'ConsBOT', appText: 'ConsBOT' },
+  { categoryKey: 'apps', appTitle: 'LexiCons', appText: 'LexiCons' },
   { categoryKey: 'busca', appTitle: 'Livros & Tratados', appText: 'Busca em Livros' },
   { categoryKey: 'busca', appTitle: 'Verbetes', appText: 'Busca em Verbetes' },
   { categoryKey: 'biblio', appTitle: 'Bibliografia de Livros', appText: 'Bibliografia de Livros' },
