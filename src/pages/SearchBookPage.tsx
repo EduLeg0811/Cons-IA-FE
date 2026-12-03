@@ -24,7 +24,7 @@ export const BOOK_OPTIONS = [
   { value: 'HSP', label: 'Homo sapiens pacificus' },
   { value: 'PROJ', label: 'Projeciologia' },
   //{ value: 'MINI_ARLINDO', label: 'Minitertúlia — Arlindo' },
-  { value: 'PROJ1986', label: 'Projeciologia (1986)' },
+  //{ value: 'PROJ1986', label: 'Projeciologia (1986)' },
   //{ value: 'QUEST', label: 'Questões Mini' },
   { value: 'ZEFIRO', label: 'Zéfiro' },
 ];

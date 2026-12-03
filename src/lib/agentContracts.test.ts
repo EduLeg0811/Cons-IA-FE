@@ -14,8 +14,8 @@ describe('contratos do Agent', () => {
 
   it('expõe as fontes novas com códigos canônicos', () => {
     const values = BOOK_OPTIONS.map((item) => item.value);
-    expect(values).toEqual(expect.arrayContaining(['PROJ1986', 'ZEFIRO']));
-    expect(values).not.toEqual(expect.arrayContaining(['700EXP', 'DUPLA', 'PROEXIS', 'TEMAS', '200TEAT']));
+    expect(values).toEqual(expect.arrayContaining(['ZEFIRO']));
+    expect(values).not.toEqual(expect.arrayContaining(['PROJ1986', '700EXP', 'DUPLA', 'PROEXIS', 'TEMAS', '200TEAT']));
   });
 
   it.each([
